@@ -75,15 +75,6 @@
     "org": true
   },
   {
-    "name": "Birk Jernström",
-    "login": "birkjernstrom",
-    "avatar": "https://avatars.githubusercontent.com/u/281715?u=80c54a0781492dc5248f693fd237b1a6d516a9ba&v=4",
-    "amount": 5,
-    "isOneTime": false,
-    "link": "https://github.com/birkjernstrom",
-    "org": false
-  },
-  {
     "name": "Shin-Rong Tsai",
     "login": "cindytsai",
     "avatar": "https://avatars.githubusercontent.com/u/6188366?u=dc37c278a087f415856ff8ae1d4d98fe5640f052&v=4",
@@ -243,6 +234,15 @@
     "amount": -1,
     "isOneTime": false,
     "link": "https://github.com/jeffheaton",
+    "org": false
+  },
+  {
+    "name": "Birk Jernström",
+    "login": "birkjernstrom",
+    "avatar": "https://avatars.githubusercontent.com/u/281715?u=80c54a0781492dc5248f693fd237b1a6d516a9ba&v=4",
+    "amount": -1,
+    "isOneTime": false,
+    "link": "https://github.com/birkjernstrom",
     "org": false
   },
   {
