@@ -1,5 +1,14 @@
 [
   {
+    "name": "ecosyste.ms",
+    "login": "ecosyste-ms",
+    "avatar": "https://avatars.githubusercontent.com/u/98474690?v=4",
+    "amount": 1293,
+    "isOneTime": true,
+    "link": "https://github.com/ecosyste-ms",
+    "org": true
+  },
+  {
     "name": "Prosefly",
     "login": "prosefly",
     "avatar": "https://prosefly.com/images/brand/mark.svg",
@@ -109,15 +118,6 @@
     "isOneTime": true,
     "link": "https://github.com/hanyixxx",
     "org": false
-  },
-  {
-    "name": "ecosyste.ms",
-    "login": "ecosyste-ms",
-    "avatar": "https://avatars.githubusercontent.com/u/98474690?v=4",
-    "amount": -1,
-    "isOneTime": true,
-    "link": "https://github.com/ecosyste-ms",
-    "org": true
   },
   {
     "name": "Codeureuses en Liberté",
